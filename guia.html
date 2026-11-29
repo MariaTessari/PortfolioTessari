@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Guia da Banca</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Fotos/logo-port.png">
+    
+</head>
+
+<body>
+
+    <header class="nav-bar">
+        <a href="index.html"><img class="logo" src="Fotos/logo-port.png" alt="Minha_Logo"></a>
+        <li class="topic">
+            <ul><a href="index.html">Início</a></ul>
+            <ul class="dropdown">
+                <a href="#" class="dropbtn" onclick="toggleMenu(event, 'dropdown-menu')">Ensino Médio<span
+                        class="drseta">▼</span></a>
+                <div class="dropdown-conteudo" id="dropdown-menu">
+                    <a href="linguagens.html">Linguagens</a>
+                    <a href="matematica.html">Matemática</a>
+                    <a href="natureza.html">Ciências da Natureza</a>
+                    <a href="humanas.html">Ciências Humanas</a>
+                </div>
+            </ul>
+            <ul class="dropdown">
+                <a href="#" class="dropbt" onclick="toggleMenu(event, 'dropdown-men')">Técnico<span
+                        class="drseta">▼</span></a>
+                <div class="dropdown-cont" id="dropdown-men">
+                    <a href="modelagem.html">Modelagem de Sistemas</a>
+                    <a href="iot.html">Internet das Coisas</a>
+                    <a href="banco.html">Banco de Dados</a>
+                    <a href="desenvolvimento.html">Desenvolvimento de Sistemas</a>
+                    <a href="aplicativos.html">Programação de Aplicativos</a>
+                    <a href="implantacao.html">Implantação de Sistemas</a>
+                    <a href="teste.html">Teste de Sistemas</a>
+                </div>
+            </ul>
+            <ul><a href="atv_extra.html">Atividades Extra</a></ul>
+            <ul><a href="guia.html">Guia</a></ul>
+            <ul><a href="#Contatos">Contato</a></ul>
+        </li>
+    </header>
+
+    <section class="guia-intro">
+        <h2>Guia da Banca</h2>
+    </section>
+
+    <div class="guia-acoes">
+        <button class="botao-link" id="btn-apresentar" type="button">▶ Modo apresentação</button>
+    </div>
+
+    <section class="area-guia" id="area1">
+        <div class="guia-topo">
+            <span class="guia-grupo">Ensino Médio</span>
+            <h2>Linguagens</h2>
+        </div>
+        <div class="guia-slots">
+            <div class="guia-slot">
+                
+                <div class="guia-capa">
+                    <span class="guia-num">Atividade 1</span>
+
+                   
+                    <a class="guia-midia" href="#" target="_blank" rel="noopener noreferrer">
+                        <img src="Fotos/NOME-DA-IMAGEM.png" alt="Foto da atividade">
+                    </a>
+
+                    <!-- SLIDE DO CANVA: para usar no lugar da imagem, apague o bloco acima e descomente este
+                    <div class="canva">
+                        <iframe loading="lazy"
+                            style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+                            src="LINK-DO-CANVA/view?embed"
+                            allowfullscreen="allowfullscreen" allow="fullscreen">
+                        </iframe>
+                    </div>
+                    -->
+                </div>
+
+                <div class="guia-corpo">
+                    <h3 class="guia-titulo">[Nome da atividade 1]</h3>
+
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">Trimestre e competência</span>
+                        <p>[ex.: 2º Trimestre, C4 e H27]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que eu fiz</span>
+                        <p>[1 ou 2 frases sobre a atividade]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que aprendi</span>
+                        <p>[o ponto principal da sua fala]</p>
+                    </div>
+
+                    <a class="btn-card guia-btn" href="#" target="_blank" rel="noopener noreferrer">Ver atividade</a>
+                </div>
+            </div>
+
+            <div class="guia-slot">
+                <div class="guia-capa">
+                    <span class="guia-num">Atividade 2</span>
+
+                    <a class="guia-midia" href="#" target="_blank" rel="noopener noreferrer">
+                        <img src="Fotos/NOME-DA-IMAGEM.png" alt="Foto da atividade">
+                    </a>
+
+                    <!-- SLIDE DO CANVA: para usar no lugar da imagem, apague o bloco acima e descomente este
+                    <div class="canva">
+                        <iframe loading="lazy"
+                            style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+                            src="LINK-DO-CANVA/view?embed"
+                            allowfullscreen="allowfullscreen" allow="fullscreen">
+                        </iframe>
+                    </div>
+                    -->
+                </div>
+
+                <div class="guia-corpo">
+                    <h3 class="guia-titulo">[Nome da atividade 2]</h3>
+
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">Trimestre e competência</span>
+                        <p>[ex.: 2º Trimestre, C4 e H27]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que eu fiz</span>
+                        <p>[1 ou 2 frases sobre a atividade]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que aprendi</span>
+                        <p>[o ponto principal da sua fala]</p>
+                    </div>
+
+                    <a class="btn-card guia-btn" href="#" target="_blank" rel="noopener noreferrer">Ver atividade</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="area-guia" id="area2">
+        <div class="guia-topo">
+            <span class="guia-grupo">Ensino Médio</span>
+            <h2>Matemática</h2>
+        </div>
+        <div class="guia-slots">
+            <div class="guia-slot">
+                <div class="guia-capa">
+                    <span class="guia-num">Atividade 1</span>
+
+                    <a class="guia-midia" href="#" target="_blank" rel="noopener noreferrer">
+                        <img src="Fotos/NOME-DA-IMAGEM.png" alt="Foto da atividade">
+                    </a>
+
+                    <!-- SLIDE DO CANVA: para usar no lugar da imagem, apague o bloco acima e descomente este
+                    <div class="canva">
+                        <iframe loading="lazy"
+                            style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+                            src="LINK-DO-CANVA/view?embed"
+                            allowfullscreen="allowfullscreen" allow="fullscreen">
+                        </iframe>
+                    </div>
+                    -->
+                </div>
+
+                <div class="guia-corpo">
+                    <h3 class="guia-titulo">[Nome da atividade 1]</h3>
+
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">Trimestre e competência</span>
+                        <p>[ex.: 2º Trimestre, C4 e H27]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que eu fiz</span>
+                        <p>[1 ou 2 frases sobre a atividade]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que aprendi</span>
+                        <p>[o ponto principal da sua fala]</p>
+                    </div>
+
+                    <a class="btn-card guia-btn" href="#" target="_blank" rel="noopener noreferrer">Ver atividade</a>
+                </div>
+            </div>
+            <div class="guia-slot">
+                <!-- EDITE AQUI -->
+                <div class="guia-capa">
+                    <span class="guia-num">Atividade 2</span>
+
+                    <!-- IMAGEM DA ATIVIDADE: troque o href pelo link da atividade e o src pelo nome da imagem (pasta Fotos) -->
+                    <a class="guia-midia" href="#" target="_blank" rel="noopener noreferrer">
+                        <img src="Fotos/NOME-DA-IMAGEM.png" alt="Foto da atividade">
+                    </a>
+
+                    <!-- SLIDE DO CANVA: para usar no lugar da imagem, apague o bloco acima e descomente este
+                    <div class="canva">
+                        <iframe loading="lazy"
+                            style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+                            src="LINK-DO-CANVA/view?embed"
+                            allowfullscreen="allowfullscreen" allow="fullscreen">
+                        </iframe>
+                    </div>
+                    -->
+                </div>
+
+                <div class="guia-corpo">
+                    <h3 class="guia-titulo">[Nome da atividade 2]</h3>
+
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">Trimestre e competência</span>
+                        <p>[ex.: 2º Trimestre, C4 e H27]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que eu fiz</span>
+                        <p>[1 ou 2 frases sobre a atividade]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que aprendi</span>
+                        <p>[o ponto principal da sua fala]</p>
+                    </div>
+
+                    <a class="btn-card guia-btn" href="#" target="_blank" rel="noopener noreferrer">Ver atividade</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="area-guia" id="area3">
+        <div class="guia-topo">
+            <span class="guia-grupo">Ensino Médio</span>
+            <h2>Ciências da Natureza</h2>
+        </div>
+        <div class="guia-slots">
+            <div class="guia-slot">
+                <!-- EDITE AQUI -->
+                <div class="guia-capa">
+                    <span class="guia-num">Atividade 1</span>
+
+                    <!-- IMAGEM DA ATIVIDADE: troque o href pelo link da atividade e o src pelo nome da imagem (pasta Fotos) -->
+                    <a class="guia-midia" href="#" target="_blank" rel="noopener noreferrer">
+                        <img src="Fotos/NOME-DA-IMAGEM.png" alt="Foto da atividade">
+                    </a>
+
+                    <!-- SLIDE DO CANVA: para usar no lugar da imagem, apague o bloco acima e descomente este
+                    <div class="canva">
+                        <iframe loading="lazy"
+                            style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+                            src="LINK-DO-CANVA/view?embed"
+                            allowfullscreen="allowfullscreen" allow="fullscreen">
+                        </iframe>
+                    </div>
+                    -->
+                </div>
+
+                <div class="guia-corpo">
+                    <h3 class="guia-titulo">[Nome da atividade 1]</h3>
+
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">Trimestre e competência</span>
+                        <p>[ex.: 2º Trimestre, C4 e H27]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que eu fiz</span>
+                        <p>[1 ou 2 frases sobre a atividade]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que aprendi</span>
+                        <p>[o ponto principal da sua fala]</p>
+                    </div>
+
+                    <a class="btn-card guia-btn" href="#" target="_blank" rel="noopener noreferrer">Ver atividade</a>
+                </div>
+            </div>
+            <div class="guia-slot">
+                <!-- EDITE AQUI -->
+                <div class="guia-capa">
+                    <span class="guia-num">Atividade 2</span>
+
+                    <!-- IMAGEM DA ATIVIDADE: troque o href pelo link da atividade e o src pelo nome da imagem (pasta Fotos) -->
+                    <a class="guia-midia" href="#" target="_blank" rel="noopener noreferrer">
+                        <img src="Fotos/NOME-DA-IMAGEM.png" alt="Foto da atividade">
+                    </a>
+
+                    <!-- SLIDE DO CANVA: para usar no lugar da imagem, apague o bloco acima e descomente este
+                    <div class="canva">
+                        <iframe loading="lazy"
+                            style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+                            src="LINK-DO-CANVA/view?embed"
+                            allowfullscreen="allowfullscreen" allow="fullscreen">
+                        </iframe>
+                    </div>
+                    -->
+                </div>
+
+                <div class="guia-corpo">
+                    <h3 class="guia-titulo">[Nome da atividade 2]</h3>
+
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">Trimestre e competência</span>
+                        <p>[ex.: 2º Trimestre, C4 e H27]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que eu fiz</span>
+                        <p>[1 ou 2 frases sobre a atividade]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que aprendi</span>
+                        <p>[o ponto principal da sua fala]</p>
+                    </div>
+
+                    <a class="btn-card guia-btn" href="#" target="_blank" rel="noopener noreferrer">Ver atividade</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="area-guia" id="area4">
+        <div class="guia-topo">
+            <span class="guia-grupo">Ensino Médio</span>
+            <h2>Ciências Humanas</h2>
+        </div>
+        <div class="guia-slots">
+            <div class="guia-slot">
+                <!-- EDITE AQUI -->
+                <div class="guia-capa">
+                    <span class="guia-num">Atividade 1</span>
+
+                    <!-- IMAGEM DA ATIVIDADE: troque o href pelo link da atividade e o src pelo nome da imagem (pasta Fotos) -->
+                    <a class="guia-midia" href="#" target="_blank" rel="noopener noreferrer">
+                        <img src="Fotos/NOME-DA-IMAGEM.png" alt="Foto da atividade">
+                    </a>
+
+                    <!-- SLIDE DO CANVA: para usar no lugar da imagem, apague o bloco acima e descomente este
+                    <div class="canva">
+                        <iframe loading="lazy"
+                            style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+                            src="LINK-DO-CANVA/view?embed"
+                            allowfullscreen="allowfullscreen" allow="fullscreen">
+                        </iframe>
+                    </div>
+                    -->
+                </div>
+
+                <div class="guia-corpo">
+                    <h3 class="guia-titulo">[Nome da atividade 1]</h3>
+
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">Trimestre e competência</span>
+                        <p>[ex.: 2º Trimestre, C4 e H27]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que eu fiz</span>
+                        <p>[1 ou 2 frases sobre a atividade]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que aprendi</span>
+                        <p>[o ponto principal da sua fala]</p>
+                    </div>
+
+                    <a class="btn-card guia-btn" href="#" target="_blank" rel="noopener noreferrer">Ver atividade</a>
+                </div>
+            </div>
+            <div class="guia-slot">
+                <!-- EDITE AQUI -->
+                <div class="guia-capa">
+                    <span class="guia-num">Atividade 2</span>
+
+                    <!-- IMAGEM DA ATIVIDADE: troque o href pelo link da atividade e o src pelo nome da imagem (pasta Fotos) -->
+                    <a class="guia-midia" href="#" target="_blank" rel="noopener noreferrer">
+                        <img src="Fotos/NOME-DA-IMAGEM.png" alt="Foto da atividade">
+                    </a>
+
+                    <!-- SLIDE DO CANVA: para usar no lugar da imagem, apague o bloco acima e descomente este
+                    <div class="canva">
+                        <iframe loading="lazy"
+                            style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+                            src="LINK-DO-CANVA/view?embed"
+                            allowfullscreen="allowfullscreen" allow="fullscreen">
+                        </iframe>
+                    </div>
+                    -->
+                </div>
+
+                <div class="guia-corpo">
+                    <h3 class="guia-titulo">[Nome da atividade 2]</h3>
+
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">Trimestre e competência</span>
+                        <p>[ex.: 2º Trimestre, C4 e H27]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que eu fiz</span>
+                        <p>[1 ou 2 frases sobre a atividade]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que aprendi</span>
+                        <p>[o ponto principal da sua fala]</p>
+                    </div>
+
+                    <a class="btn-card guia-btn" href="#" target="_blank" rel="noopener noreferrer">Ver atividade</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="area-guia" id="area5">
+        <div class="guia-topo">
+            <span class="guia-grupo">Técnico</span>
+            <h2>Técnico</h2>
+        </div>
+        <div class="guia-slots">
+            <div class="guia-slot">
+                <!-- EDITE AQUI -->
+                <div class="guia-capa">
+                    <span class="guia-num">Atividade 1</span>
+
+                    <!-- IMAGEM DA ATIVIDADE: troque o href pelo link da atividade e o src pelo nome da imagem (pasta Fotos) -->
+                    <a class="guia-midia" href="#" target="_blank" rel="noopener noreferrer">
+                        <img src="Fotos/NOME-DA-IMAGEM.png" alt="Foto da atividade">
+                    </a>
+
+                    <!-- SLIDE DO CANVA: para usar no lugar da imagem, apague o bloco acima e descomente este
+                    <div class="canva">
+                        <iframe loading="lazy"
+                            style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+                            src="LINK-DO-CANVA/view?embed"
+                            allowfullscreen="allowfullscreen" allow="fullscreen">
+                        </iframe>
+                    </div>
+                    -->
+                </div>
+
+                <div class="guia-corpo">
+                    <h3 class="guia-titulo">[Nome da atividade 1]</h3>
+
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">Trimestre e competência</span>
+                        <p>[ex.: 2º Trimestre, C4 e H27]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que eu fiz</span>
+                        <p>[1 ou 2 frases sobre a atividade]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que aprendi</span>
+                        <p>[o ponto principal da sua fala]</p>
+                    </div>
+
+                    <a class="btn-card guia-btn" href="#" target="_blank" rel="noopener noreferrer">Ver atividade</a>
+                </div>
+            </div>
+            <div class="guia-slot">
+                <!-- EDITE AQUI -->
+                <div class="guia-capa">
+                    <span class="guia-num">Atividade 2</span>
+
+                    <!-- IMAGEM DA ATIVIDADE: troque o href pelo link da atividade e o src pelo nome da imagem (pasta Fotos) -->
+                    <a class="guia-midia" href="#" target="_blank" rel="noopener noreferrer">
+                        <img src="Fotos/NOME-DA-IMAGEM.png" alt="Foto da atividade">
+                    </a>
+
+                    <!-- SLIDE DO CANVA: para usar no lugar da imagem, apague o bloco acima e descomente este
+                    <div class="canva">
+                        <iframe loading="lazy"
+                            style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+                            src="LINK-DO-CANVA/view?embed"
+                            allowfullscreen="allowfullscreen" allow="fullscreen">
+                        </iframe>
+                    </div>
+                    -->
+                </div>
+
+                <div class="guia-corpo">
+                    <h3 class="guia-titulo">[Nome da atividade 2]</h3>
+
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">Trimestre e competência</span>
+                        <p>[ex.: 2º Trimestre, C4 e H27]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que eu fiz</span>
+                        <p>[1 ou 2 frases sobre a atividade]</p>
+                    </div>
+                    <div class="guia-campo">
+                        <span class="guia-rotulo">O que aprendi</span>
+                        <p>[o ponto principal da sua fala]</p>
+                    </div>
+
+                    <a class="btn-card guia-btn" href="#" target="_blank" rel="noopener noreferrer">Ver atividade</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="guia-nav">
+        <button id="guia-ant" type="button">◀</button>
+        <span id="guia-info">1 / 5</span>
+        <button id="guia-prox" type="button">▶</button>
+        <button id="guia-sair" type="button">Sair</button>
+    </div>
+
+    <footer id="Contatos">
+        <h3>Contatos</h3>
+        <ul>
+            <li>m.eduardatezzari@gmail.com</li>
+            <li>(48) 98835-8833</li> <br>
+            <div class="icon">
+                <a href="https://www.linkedin.com/in/maria-eduarda-tessari-6a8666365/" target="_blank"><img
+                        src="Fotos/LinkedIn.png" alt="LinkedIn"></a>
+
+                <a href="https://www.instagram.com/madutessari/" target="_blank"><img src="Fotos/Instagram.png"
+                        alt="Instagram"></a>
+
+                <a href="https://github.com/MariaTessari" target="_blank"><img src="Fotos/GitHub.png" alt="GitHub"></a>
+            </div>
+        </ul>
+        <p>&copy; 2026 Maria Eduarda Tessari. Todos os direitos reservados.</p>
+    </footer>
+    <script src="script.js"></script>
+   
+
+</body>
+
+</html>

@@ -141,3 +141,30 @@ function abrirTrimestre(evento, idTrimestre) {
     document.getElementById(idTrimestre).style.display = "block";
     evento.currentTarget.className += " ativo";
 }
+
+// ABA DO GUIA // ==========================================================================
+(function () {
+            var areas = document.querySelectorAll('.area-guia');
+            var atual = 0;
+            var info = document.getElementById('guia-info');
+            function mostrar(i) {
+                atual = (i + areas.length) % areas.length;
+                areas.forEach(function (a, n) { a.classList.toggle('atual', n === atual); });
+                info.textContent = (atual + 1) + ' / ' + areas.length;
+                window.scrollTo(0, 0);
+            }
+            function alternar(ligar) {
+                document.body.classList.toggle('apresentando', ligar);
+                if (ligar) mostrar(atual);
+            }
+            document.getElementById('btn-apresentar').addEventListener('click', function () { alternar(true); });
+            document.getElementById('guia-sair').addEventListener('click', function () { alternar(false); });
+            document.getElementById('guia-ant').addEventListener('click', function () { mostrar(atual - 1); });
+            document.getElementById('guia-prox').addEventListener('click', function () { mostrar(atual + 1); });
+            document.addEventListener('keydown', function (ev) {
+                if (!document.body.classList.contains('apresentando')) return;
+                if (ev.key === 'ArrowRight') mostrar(atual + 1);
+                if (ev.key === 'ArrowLeft') mostrar(atual - 1);
+                if (ev.key === 'Escape') alternar(false);
+            });
+        })();
