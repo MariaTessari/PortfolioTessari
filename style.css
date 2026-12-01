@@ -1036,3 +1036,34 @@ body.apresentando .guia-campo p { font-size: 18px; }
 .guia-nav button { background: #c298e2; color: #26053d; border: none; border-radius: 20px; padding: 6px 14px;
     cursor: pointer; font-weight: 700; }
 body.apresentando .guia-nav { display: flex; }
+
+/* ==========================================================================
+   CORREÇÕES: linha branca/lilás no topo de imagens e carrosséis
+   (a regra global "img { margin-top: 10px }" empurrava as imagens para baixo,
+   deixando o fundo do container aparecer em cima)
+   ========================================================================== */
+.slide,
+.carrossel-slides img,
+.atividade-img,
+.guia-midia img,
+.tinker-img,
+.certificados,
+.segundo-ano {
+    margin-top: 0;
+}
+
+.slide,
+.guia-midia img {
+    display: block;
+}
+
+/* Largura da área branca do index.html */
+.capa-index {
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+/* seções internas (branco sobre branco) não precisam de margem extra: dá mais espaço ao conteúdo */
+.capa-index section {
+    margin: 0;
+}
